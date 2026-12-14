@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tienda de Software</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="encabezado">
+    <div>
+      <p class="etiqueta">ADMINISTRACIÓN</p>
+      <h1>Tienda de Software</h1>
+      <p>Gestioná tus aplicaciones desde un solo lugar.</p>
+    </div>
+    <div class="icono-header" aria-hidden="true">▦</div>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel">
+      <div class="titulo-seccion">
+        <div>
+          <p class="etiqueta">NUEVA APLICACIÓN</p>
+          <h2>Agregar aplicación</h2>
+        </div>
+      </div>
+
+      <form id="formulario-aplicacion">
+        <div class="campos">
+          <label>
+            Nombre de la aplicación
+            <input type="text" id="nombre" placeholder="Ej. Photoshop" required>
+          </label>
+          <label>
+            Desarrollador
+            <input type="text" id="desarrollador" placeholder="Ej. Adobe" required>
+          </label>
+          <label>
+            Tamaño (MB)
+            <input type="number" id="tamano" min="1" step="1" placeholder="Ej. 850" required>
+          </label>
+          <label>
+            Estado inicial
+            <select id="estado">
+              <option value="No instalada">No instalada</option>
+              <option value="Instalada">Instalada</option>
+            </select>
+          </label>
+        </div>
+        <button class="boton boton-principal" type="submit">＋ Agregar aplicación</button>
+      </form>
+    </section>
+
+    <section class="resumen">
+      <div>
+        <p class="etiqueta">APLICACIONES REGISTRADAS</p>
+        <strong id="total-aplicaciones">0</strong>
+        <span>en la tienda</span>
+      </div>
+      <button id="boton-contar" class="boton boton-secundario" type="button">
+        Ver aplicaciones instaladas
+      </button>
+    </section>
+
+    <section class="seccion-listado">
+      <div class="titulo-seccion">
+        <div>
+          <p class="etiqueta">CATÁLOGO</p>
+          <h2>Mis aplicaciones</h2>
+        </div>
+        <span id="contador-listado" class="contador">0 aplicaciones</span>
+      </div>
+      <div id="lista-aplicaciones" class="grilla">
+        <!-- Las tarjetas se generan dinámicamente con JavaScript -->
+      </div>
+      <p id="mensaje-vacio" class="mensaje-vacio">
+        Todavía no hay aplicaciones. Completá el formulario para agregar la primera.
+      </p>
+    </section>
+  </main>
+
+  <footer>Proyecto de Programación Orientada a Objetos · HTML, CSS y JavaScript</footer>
+</body>
+</html>
